@@ -1,0 +1,20 @@
+/* Custom precise styles mirroring the design preview glass effect cards */
+.custom-card-shadow {
+  box-shadow: 0 20px 40px -15px rgba(6, 44, 34, 0.04);
+}
+
+.custom-hero-shadow {
+  box-shadow: 0 40px 80px -20px rgba(6, 44, 34, 0.08);
+}
+
+/* Hide structural scrollbars during rendering loops */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f3f9f7;
+}
+::-webkit-scrollbar-thumb {
+  background: #10b981;
+  border-radius: 10px;
+}

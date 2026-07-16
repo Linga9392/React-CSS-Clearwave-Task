@@ -1,0 +1,68 @@
+{
+    "stats": [
+        {
+            "id": 1,
+            "number": "17k+",
+            "label": "Active Users"
+        },
+        {
+            "id": 2,
+            "number": "11x",
+            "label": "ROI Average"
+        },
+        {
+            "id": 3,
+            "number": "34.3s",
+            "label": "Setup Time"
+        },
+        {
+            "id": 4,
+            "number": "6x",
+            "label": "Faster Work"
+        }
+    ],
+    "testimonials": [
+        {
+            "id": 1,
+            "text": "This tool saved us 20 hours a week!",
+            "author": "Sarah L."
+        },
+        {
+            "id": 2,
+            "text": "Clean UI and powerful features.",
+            "author": "Mike R."
+        }
+    ],
+    "pricing": [
+        {
+            "id": 1,
+            "plan": "month",
+            "price": "$29",
+            "features": [
+                "5 Projects",
+                "10GB Storage",
+                "Email Support"
+            ]
+        },
+        {
+            "id": 2,
+            "plan": "month",
+            "price": "$79",
+            "features": [
+                "20 Projects",
+                "100GB Storage",
+                "Priority Support"
+            ]
+        },
+        {
+            "id": 3,
+            "plan": "month",
+            "price": "$199",
+            "features": [
+                "Unlimited",
+                "1TB Storage",
+                "24/7 Support"
+            ]
+        }
+    ]
+}
